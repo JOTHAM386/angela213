@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Gift Unwrap</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="gift-cover">
+
+  <!-- Pink Boxes -->
+  <div class="box top-left" id="box1"></div>
+  <div class="box top-right" id="box2"></div>
+  <div class="box bottom-left" id="box3"></div>
+  <div class="box bottom-right" id="box4"></div>
+ 
+  <!-- Ribbons -->
+  <div class="ribbon vertical left" id="ribbonLeft"></div>
+  <div class="ribbon vertical right" id="ribbonRight"></div>
+  <div class="ribbon horizontal top" id="ribbonTop"></div>
+  <div class="ribbon horizontal bottom" id="ribbonBottom"></div>
+
+  <!-- Ribbon Knot -->
+  <div class="ribbon-knot" id="ribbonKnot">
+    <div class="loop top"></div>
+    <div class="loop bottom"></div>
+    <div class="loop left"></div>
+    <div class="loop right"></div>
+    <div class="knot-center"></div>
+  </div>
+
+  <!-- Heart Container (only one!) -->
+  <div class="heart-container" id="heartContainer"></div>
+</div>
+
+<h1 id="instruction">CLICK EACH PICTURE TO REVEAL THE MESSAGE</h1>
+
+ <div class="content">
+  <h1 id="themessage"></h1> 
+  <div class="text-box">
+    <div class="image-row">
+      <img src="images/2.jpg" id="image1" class="box-img" alt="1">
+      <img src="images/1.jpg" id="image2" class="box-img" alt="2">
+      <img src="images/3.jpg" id="image3" class="box-img" alt="3">
+    </div>
+  </div>
+  <button id="resetBtn">Reset</button>
+</div>
+<audio id="celebrationSong" src="Adie - Paraluman (Official Lyric Video).mp3"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
